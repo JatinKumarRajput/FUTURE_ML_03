@@ -1,0 +1,18 @@
+# Environment variables
+.env
+
+# Dialogflow service account key
+dialogflow_key.json
+
+# Dataset files
+Dataset/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
